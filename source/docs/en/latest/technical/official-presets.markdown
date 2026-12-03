@@ -6,7 +6,7 @@ Project_URL:     https://handbrake.fr/
 Project_Version: Latest
 Language:        English
 Language_Code:   en
-Authors:         [ Bradley Sepos <bradley@bradleysepos.com> (BradleyS) ]
+Authors:         [ Bradley Sepos <bradley@bradleysepos.com> (BradleyS), Anton Kesy <anton.kesy@intel.com> ]
 Copyright:       2026 HandBrake Team
 License:         Creative Commons Attribution-ShareAlike 4.0 International
 License_Abbr:    CC BY-SA 4.0
@@ -160,11 +160,11 @@ HandBrake will disable any Hardware `Preset` where the associated hardware and s
 
 | Preset                              | Type | Video | Audio      | Encoding Speed |
 |-------------------------------------|------|-------|------------|----------------|
-| AV1 QSV 2160p60 4K                  | MP4  | AV1   | AAC stereo | Very Fast      |
+| AV1 QSV 2160p 4K                    | MP4  | AV1   | AAC stereo | Very Fast      |
 | H.265 NVENC 2160p60 4K              | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 NVENC 1080p60                 | MP4  | H.265 | AAC stereo | Very Fast      |
-| H.265 QSV 2160p60 4K                | MP4  | H.265 | AAC stereo | Very Fast      |
-| H.265 QSV 1080p60                   | MP4  | H.265 | AAC stereo | Very Fast      |
+| H.265 QSV 2160p 4K                  | MP4  | H.265 | AAC stereo | Very Fast      |
+| H.265 QSV 1080p                     | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 VCN 2160p60 4K                | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 VCN 1080p60                   | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 MF 2160p60 4K                 | MP4  | H.265 | AAC stereo | Very Fast      |

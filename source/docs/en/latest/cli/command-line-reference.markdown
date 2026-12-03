@@ -6,7 +6,7 @@ Project_URL:     https://handbrake.fr/
 Project_Version: Latest
 Language:        English
 Language_Code:   en
-Authors:         [ Bradley Sepos <bradley@bradleysepos.com> (BradleyS), Scott (s55) ]
+Authors:         [ Bradley Sepos <bradley@bradleysepos.com> (BradleyS), Scott (s55), Anton Kesy <anton.kesy@intel.com> ]
 Copyright:       2025 HandBrake Team
 License:         Creative Commons Attribution-ShareAlike 4.0 International
 License_Abbr:    CC BY-SA 4.0
@@ -858,3 +858,20 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                the video track.
                                If 'number' is omitted, the first SSA is burned.
                                'number' is a 1-based index into the 'ssa-file' list
+
+
+    Intel Quick Sync Video Options -----------------------------------------------
+
+       --enable-qsv-decoding   Allow QSV hardware decoding of the video track
+       --disable-qsv-decoding  Disable QSV hardware decoding of the video track,
+                               forcing software decoding instead
+       --qsv-async-depth[=number]
+                               Set the number of asynchronous operations that
+                               should be performed before the result is
+                               explicitly synchronized.
+                               Omit 'number' for zero.
+                               (default: 4)
+       --qsv-adapter[=index]
+                               Set QSV hardware graphics adapter index
+                               (default: QSV hardware graphics adapter with
+                               highest hardware generation)
