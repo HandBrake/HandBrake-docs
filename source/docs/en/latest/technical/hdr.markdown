@@ -20,16 +20,16 @@ HDR encoding
 
 All encoders that support 10-bit encoding are also capable of HDR10 encoding. The follow encoders support higher than 8-bit.
 
-| Encoder             |
-|---------------------|
-| x264                |
-| x265                |
-| SVT-AV1             |
-| VP9                 |
-| NVIDIA NVEnc        |
-| AMD VCN             |
-| Intel QuickSync     |
-| Apple VideoToolbox  |
+| Encoder                |
+|------------------------|
+| x264                   |
+| x265                   |
+| SVT-AV1                |
+| VP9                    |
+| NVIDIA NVEnc           |
+| AMD VCN                |
+| Intel Quick Sync Video |
+| Apple VideoToolbox     |
 
 HandBrake will automatically passthru mastering display metadata and content light metadata from the source video to to final encode. For x265 encodings, HandBrake will also set the hdr-opt flag for you.
 

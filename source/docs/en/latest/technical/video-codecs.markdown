@@ -25,7 +25,7 @@ The following video codecs are available for encoding in HandBrake.
     - Widely supported by media players, including mobile devices
     - Several different encoders are supported: 
       - In software: x264  
-      - In hardware: Intel QuickSync, AMD VCE, Nvidia NVENC and ARM devices though MediaFoundation.
+      - In hardware: Intel QSV, AMD VCE, Nvidia NVENC and ARM devices though MediaFoundation.
 
 - H.265 (HEVC)
 
@@ -36,7 +36,7 @@ The following video codecs are available for encoding in HandBrake.
     - Limited device compatibility compared to H.264/AVC, but this is improving rapidly
     - Several different encoders are supported: 
       - In software: x265  
-      - In hardware: Intel QuickSync, AMD VCE, Nvidia NVENC and ARM devices though MediaFoundation.
+      - In hardware: Intel QSV, AMD VCE, Nvidia NVENC and ARM devices though MediaFoundation.
 
 - MPEG-4:
 
@@ -55,7 +55,7 @@ The following video codecs are available for encoding in HandBrake.
     - Developed by Alliance for Open Media and the successor to VP9, is a free and open video codec.
     - Several different encoders are supported: 
       - In software: SVT-AV1  
-      - In hardware: Intel QuickSync, Nvidia NVEnc, AMD VCN
+      - In hardware: Intel QSV, Nvidia NVEnc, AMD VCN
 
 - VP9 (libvpx):
 
