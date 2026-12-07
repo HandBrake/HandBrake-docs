@@ -116,8 +116,6 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                the same time
        --keep-metadata         Preserve the source's common metadata
        --no-metadata           Disable preset 'keep-metadata'
-                               of streams so that all streams start at exactly
-                               the same time
        --inline-parameter-sets Create adaptive streaming compatible output.
                                Inserts parameter sets (SPS and PPS) inline
                                in the video stream before each IDR.
