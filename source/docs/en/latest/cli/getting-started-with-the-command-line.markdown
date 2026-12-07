@@ -85,7 +85,7 @@ This section runs the HandBrake CLI by its name `HandBrakeCLI`. If you have not 
 HandBrakeCLI -i "~/Movies/my-source-video.mov" -e x264 -q 22.0 -E aac -B 160 --mixdown stereo -o "~/Movies/my-converted-video.mp4"
 
 # Windows
-HandBrakeCLI -i "C:\Users\<username>\Videos\my-source-video.mov" -e x264 -q 22.0 -E aac -B 160 --mixdown stereo -o "C:\Users\<username>\Videos\my-converted-video.mp4"
+HandBrakeCLI -i "C:\Users\{username}\Videos\my-source-video.mov" -e x264 -q 22.0 -E aac -B 160 --mixdown stereo -o "C:\Users\{username}\Videos\my-converted-video.mp4"
 ```
 
 ### Example MKV container with AV1 video and Opus stereo audio
@@ -95,7 +95,7 @@ HandBrakeCLI -i "C:\Users\<username>\Videos\my-source-video.mov" -e x264 -q 22.0
 HandBrakeCLI -i "~/Movies/my-source-video.mov" -e svt_av1_10bit -q 34.5 -E opus -B 160 --mixdown stereo -o "~/Movies/my-converted-video.mkv"
 
 # Windows
-HandBrakeCLI -i "C:\Users\<username>\Videos\my-source-video.mov" -e svt_av1_10bit -q 34.5 -E opus -B 160 --mixdown stereo -o "C:\Users\<username>\Videos\my-converted-video.mkv"
+HandBrakeCLI -i "C:\Users\{username}\Videos\my-source-video.mov" -e svt_av1_10bit -q 34.5 -E opus -B 160 --mixdown stereo -o "C:\Users\{username}\Videos\my-converted-video.mkv"
 ```
 
 ### Example using the graphical interface app presets
@@ -107,5 +107,5 @@ HandBrakeCLI -i "C:\Users\<username>\Videos\my-source-video.mov" -e svt_av1_10bi
 HandBrakeCLI -i "~/Movies/my-source-video.mov" --preset-import-gui --preset "HQ 2160p60 4K AV1 Surround" -o "~/Movies/my-converted-video.mp4"
 
 # Windows
-HandBrakeCLI -i "C:\Users\<username>\Videos\my-source-video.mov" --preset-import-gui --preset "HQ 2160p60 4K AV1 Surround" -o "C:\Users\<username>\Videos\my-converted-video.mp4"
+HandBrakeCLI -i "C:\Users\{username}\Videos\my-source-video.mov" --preset-import-gui --preset "HQ 2160p60 4K AV1 Surround" -o "C:\Users\{username}\Videos\my-converted-video.mp4"
 ```
