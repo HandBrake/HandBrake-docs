@@ -60,7 +60,7 @@ Support for Intel Arc on Linux has complex system requirements. *Changing your s
 
 Support for the Intel Quick Sync Video encoder and decoder is enabled in preferences on the `Video` tab. If your system is not supported, the option is disabled.
 
-On the command line, select a QSV encoder with `--encoder`, and enable QSV decoding with `--enable-hw-decoding qsv`. See the [command line reference](../cli/command-line-reference.markdown).
+On the command line, select a QSV encoder with `--encoder`, and enable QSV decoding with `--enable-qsv-decoding` (or `--enable-hw-decoding qsv`). See the [command line reference](../cli/command-line-reference.markdown).
 
 ## Presets
 
