@@ -115,8 +115,8 @@ Table of contents
 
 ## CLI documentation
 
+- [Getting started with the command line](cli/getting-started-with-the-command-line.markdown)
 - [Command line reference](cli/command-line-reference.markdown)
-- [CLI options list](cli/cli-options.markdown)<span class="notice draft"><span>draft</span></span>
 
 
 ## Technical documentation

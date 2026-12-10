@@ -6,8 +6,8 @@ Project_URL:     https://handbrake.fr/
 Project_Version: Latest
 Language:        English
 Language_Code:   en
-Authors:         [ Bradley Sepos <bradley@bradleysepos.com> (BradleyS), Scott (s55), Anton Kesy <anton.kesy@intel.com> ]
-Copyright:       2025 HandBrake Team
+Authors:         [ Bradley Sepos <bradley@bradleysepos.com> (BradleyS), Scott (s55) ]
+Copyright:       2026 HandBrake Team
 License:         Creative Commons Attribution-ShareAlike 4.0 International
 License_Abbr:    CC BY-SA 4.0
 License_URL:     https://handbrake.fr/docs/license.html
@@ -31,6 +31,7 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
        --version               Print version
        --json                  Log title, progress, and version info in
                                JSON format
+       --no-stdin              Do not read from stdin or the keyboard
        -v, --verbose[=number]  Be verbose (optional argument: logging level)
        -Z, --preset <string>   Select preset by name (case-sensitive)
                                Enclose names containing spaces in double quotation
@@ -115,8 +116,6 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                the same time
        --keep-metadata         Preserve the source's common metadata
        --no-metadata           Disable preset 'keep-metadata'
-                               of streams so that all streams start at exactly
-                               the same time
        --inline-parameter-sets Create adaptive streaming compatible output.
                                Inserts parameter sets (SPS and PPS) inline
                                in the video stream before each IDR.
@@ -292,10 +291,6 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                corresponding audio track without modification
                                if passthru is supported for the audio type.
                                Separate tracks by commas.
-                               Defaults:
-                                   av_mp4   av_aac
-                                   av_mkv   mp3
-                                   av_webm  opus
            --audio-copy-mask <string>
                                Set audio codecs that are permitted when the
                                "copy" audio encoder option is specified
@@ -327,21 +322,7 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                    6point1
                                    7point1
                                    7point1_sdds
-                                   5_2_lfe
                                Separate tracks by commas.
-                               Defaults:
-                                   none             up to dpl2
-                                   av_aac           up to 7point1
-                                   ac3              up to 5point1
-                                   eac3             up to 5point1
-                                   truehd           up to 5point1
-                                   mp3              up to dpl2
-                                   opus             up to 7point1
-                                   vorbis           up to dpl2
-                                   flac16           up to 7point1
-                                   flac24           up to 7point1
-                                   alac16           up to 7point1
-                                   alac24           up to 7point1
            --normalize-mix     Normalize audio mix levels to prevent clipping.
                   <string>     Separate tracks by commas.
                                0 = Disable Normalization (default)
@@ -385,6 +366,61 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
 
     Audio Filters Options --------------------------------------------------------
 
+           --adeclick[=string] Apply a declick filter to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Custom Format:
+                                   window=w:overlap=o:arorder=a:threshold=t:
+                                   burst=b:method=m:add=a:save=s
+                               Default:
+                                   window=55:overlap=75:arorder=2:threshold=2:
+                                   burst=2
+           --no-adeclick       Disable preset audio declick filter.
+           --adeclip[=string]  Apply a declip filter to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Custom Format:
+                                   window=w:overlap=o:arorder=a:threshold=t:
+                                   hsize=h:method=m:add=a:save=s
+                               Default:
+                                   window=55:overlap=75:arorder=8:threshold=10
+           --no-adeclip        Disable preset audio declip filter.
+           --afftdn[=string]   Apply a FFT denoise filter to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Custom Format:
+                                   noise_reduction=n:noise_floor=n:noise_type=n:
+                                   band_noise=b:residual_floor=r:track_noise=t:
+                                   track_residual=t:output_mode=o:adaptivity=a:
+                                   floor_offset=f:noise_link=n:band_multiplier=b:
+                                   sample_noise=s:gain_smooth=g
+                               Default:
+                                   noise_reduction=12:noise_floor=-50
+           --no-afftdn         Disable preset audio FFT denoise filter.
+           --anlmeans[=string] Apply a NLMeans denoise filter to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Custom Format:
+                                   strength=s:patch=p:research=r:output=o:smooth=s
+                               Default:
+                                   strength=0.00001:patch=0.002:research=0.006
+           --no-anlmeans       Disable preset audio NLMeans filter.
+           --agate[=string]    Apply a noise gate to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Presets:
+                                   light
+                                   moderate
+                                   strong
+                               Custom Format:
+                                   level_in=l:mode=m:range=r:threshold=t:ratio=r:
+                                   attack=a:release=r:makeup=m:knee=k:link=l:
+                                   detection=d:level_sc=l
+                               Default:
+                                   level_in=1:mode=0:range=0.06125:threshold=0.125:
+                                   ratio=2:attack=20:release=250:makeup=1:
+                                   knee=2.82843:link=0:detection=1:level_sc=1
+           --no-agate          Disable the preset audio noise gate filter.
            --acompressor[=string]
                                Apply a dynamic range compressor to audio.
                                Separate tracks by commas. An empty entry leaves
@@ -395,14 +431,14 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                    strong
                                    nightmode
                                Custom Format:
-                                   level-in=l:mode=m:threshold=t:ratio=r:attack=a:
+                                   level_in=l:mode=m:threshold=t:ratio=r:attack=a:
                                    release=r:makeup=m:knee=k:link=l:detection=d:
-                                   level-sc=l:mix=m
+                                   level_sc=l:mix=m
                                Default:
-                                   level-in=1:mode=0:threshold=0.125:ratio=2:
+                                   level_in=1:mode=0:threshold=0.125:ratio=2:
                                    attack=20:release=250:makeup=1:knee=2.82843:
-                                   link=0:detection=1:level-sc=1:mix=1
-           --no-acompressor    Disable the audio compressor.
+                                   link=0:detection=1:level_sc=1:mix=1
+           --no-acompressor    Disable the preset audio compressor filter.
            --acompressor-tune <string>
                                Tune the audio compressor to content type.
                                Separate tracks by commas, or give a single value
@@ -412,22 +448,56 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                    none
                                    voice
                                    music
-           --agate[=string]    Apply a noise gate to audio.
+           --alimiter[=string] Apply a limiter to audio.
                                Separate tracks by commas. An empty entry leaves
                                the track unaffected.
-                               Presets:
-                                   light
-                                   moderate
-                                   strong
                                Custom Format:
-                                   level-in=l:mode=m:range=r:threshold=t:ratio=r:
-                                   attack=a:release=r:makeup=m:knee=k:link=l:
-                                   detection=d:level-sc=l
+                                   level_in=l:level_out=l:limit=l:attack=a:
+                                   release=r:asc=a:asc_level=a:level=l:latency=l
                                Default:
-                                   level-in=1:mode=0:range=0.06125:threshold=0.125:
-                                   ratio=2:attack=20:release=250:makeup=1:
-                                   knee=2.82843:link=0:detection=1:level-sc=1
-           --no-agate          Disable the audio noise gate.
+                                   level_in=1:level_out=1:limit=1:attack=5:
+                                   release=50:asc=0:asc_level=0.5:level=1:
+                                   latency=0
+           --no-alimiter       Disable the preset audio limiter filter.
+           --dialoguenhance[=string]
+                               Apply a dialogue enhance in stereo to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Custom Format:
+                                   original=o:enhance=e:voice=v
+                               Default:
+                                   original=1:enhance=1:voice=2
+           --no-dialoguenhance Disable the preset dialogue enhance filter.
+           --crossfeed[=string]
+                               Apply a headphone crossfeed filter to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Custom Format:
+                                   strength=s:range=r:slope=s:level_in=l:
+                                   level_out=l:block_size=b
+                               Default:
+                                   strength=0.2:range=0.5:slope=0.5
+           --no-crossfeed      Disable the preset headphone crossfeed filter.
+           --stereowiden[=string]
+                               Apply a stereo widen filter to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Custom Format:
+                                   delay=d:feedback=f:crossfeed=c:drymix=d
+                               Default:
+                                   delay=20:feedback=0.3:crossfeed=0.3:drymix=0.8
+           --no-stereowiden    Disable the preset stereo widen filter.
+           --loudnorm[=string]
+                               Apply a EBU R128 loudness normalization filter to audio.
+                               Separate tracks by commas. An empty entry leaves
+                               the track unaffected.
+                               Custom Format:
+                                   i=i:lra=l:tp=t:measured_i=m:measured_lra=m:
+                                   measured_tp=m:measured_thresh=m:offset=o:
+                                   linear=l:dual_mono=d:print_format=p
+                               Default:
+                                   i=-24.0:lra=7.0:tp=-2.0
+           --no-loudnorm       Disable the preset loudness normalization filter.
 
 
     Picture Options --------------------------------------------------------------

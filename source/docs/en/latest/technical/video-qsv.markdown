@@ -84,7 +84,7 @@ The CPU will still be used for:
 - Most video filters
 - Audio encoding
 - HandBrake's core engine (audio/video sync, etc.)
-- Subtitle handling
+- Subtitles
 - Muxing
 
 These operations all happen in parallel as the encode job progresses. As such, it is normal to see high (or even 100%) CPU utilization even when using QSV.
