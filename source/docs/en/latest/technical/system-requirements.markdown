@@ -6,7 +6,7 @@ Project_URL:     https://handbrake.fr/
 Project_Version: Latest
 Language:        English
 Language_Code:   en
-Authors:         [ Scott (s55), Bradley Sepos <bradley@bradleysepos.com> (BradleyS) ]
+Authors:         [ Scott (s55), Bradley Sepos <bradley@bradleysepos.com> (BradleyS), Anton Kesy <anton.kesy@intel.com> ]
 Copyright:       2026 HandBrake Team
 License:         Creative Commons Attribution-ShareAlike 4.0 International
 License_Abbr:    CC BY-SA 4.0
@@ -22,7 +22,7 @@ The following is the minimum level of hardware HandBrake formally supports.
 
 - Processor:
   - AMD Ryzen, Threadripper, or Epyc
-  - Intel Core (9th generation and newer) i3, i5, i7, i9, Ultra or equivalent Xeon
+  - Intel Core (9th generation and newer) i3, i5, i7, i9, Core Ultra or equivalent Xeon
   - Apple Silicon M1 and newer
 - Minimum System Memory:
   - 16 GB for transcoding standard and high definition video (480p/576p/720p/1080p)
@@ -35,7 +35,7 @@ The following is the minimum level of hardware HandBrake formally supports.
 While it may be technically possible to run HandBrake on hardware not meeting these requirements, it is not recommended. 
 
 <!-- .system-windows -->
-### Notice: Users with Intel CPU's
+### Notice: Users with Intel CPUs
 
 If you are running a 13th or 14th generation Intel CPU, please make sure you are running the latest BIOS to avoid system stability issues. 
 

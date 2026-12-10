@@ -6,7 +6,7 @@ Project_URL:     https://handbrake.fr/
 Project_Version: Latest
 Language:        English
 Language_Code:   en
-Authors:         [ Bradley Sepos <bradley@bradleysepos.com> (BradleyS), Scott (s55) ]
+Authors:         [ Bradley Sepos <bradley@bradleysepos.com> (BradleyS), Scott (s55), Anton Kesy <anton.kesy@intel.com> ]
 Copyright:       2026 HandBrake Team
 License:         Creative Commons Attribution-ShareAlike 4.0 International
 License_Abbr:    CC BY-SA 4.0
@@ -25,7 +25,7 @@ The following video codecs are available for encoding in HandBrake.
     - Widely supported by media players, including mobile devices
     - Several different encoders are supported: 
       - In software: x264  
-      - In hardware: Intel QuickSync, AMD VCE, Nvidia NVENC and ARM devices though MediaFoundation.
+      - In hardware: Intel QSV, AMD VCE, Nvidia NVENC and ARM devices though MediaFoundation.
 
 - H.265 (HEVC)
 
@@ -36,7 +36,7 @@ The following video codecs are available for encoding in HandBrake.
     - Limited device compatibility compared to H.264/AVC, but this is improving rapidly
     - Several different encoders are supported: 
       - In software: x265  
-      - In hardware: Intel QuickSync, AMD VCE, Nvidia NVENC and ARM devices though MediaFoundation.
+      - In hardware: Intel QSV, AMD VCE, Nvidia NVENC and ARM devices though MediaFoundation.
 
 - MPEG-4:
 
@@ -55,13 +55,16 @@ The following video codecs are available for encoding in HandBrake.
     - Developed by Alliance for Open Media and the successor to VP9, is a free and open video codec.
     - Several different encoders are supported: 
       - In software: SVT-AV1  
-      - In hardware: Intel QuickSync, Nvidia NVEnc, AMD VCN
+      - In hardware: Intel QSV, Nvidia NVEnc, AMD VCN
 
-- VP9 (libvpx):
+- VP9:
 
     - Developed by Google and the successor to VP8, VP9 is a free and open video codec
     - Comparable to HEVC/H.265 in quality and file size
     - Slower encoding compared to x265
+        - Several different encoders are supported:
+            - In software: libvpx
+            - In hardware: Intel QSV
 
 - VP8 (libvpx):
 

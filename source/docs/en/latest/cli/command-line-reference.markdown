@@ -137,6 +137,7 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                    ffv1
                                    x264
                                    x264_10bit
+                                   qsv_h264
                                    vce_h264
                                    nvenc_h264
                                    vaapi_h264
@@ -164,6 +165,8 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                    VP9
                                    vaapi_VP9
                                    VP9_10bit
+                                   qsv_vp9
+                                   qsv_vp9_10bit
                                    dnxhr
                                    dnxhr_10bit
                                    ff_prores
@@ -928,3 +931,14 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
                                the video track.
                                If 'number' is omitted, the first SSA is burned.
                                'number' is a 1-based index into the 'ssa-file' list
+
+
+    Intel Quick Sync Video Options -----------------------------------------------
+
+       --enable-qsv-decoding   Allow QSV hardware decoding of the video track
+       --disable-qsv-decoding  Disable QSV hardware decoding of the video track,
+                               forcing software decoding instead
+       --qsv-adapter[=index]
+                               Set QSV hardware graphics adapter index
+                               (default: QSV hardware graphics adapter with
+                               highest hardware generation)
