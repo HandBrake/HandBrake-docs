@@ -61,6 +61,7 @@ The following video codecs are available for encoding in HandBrake.
 
     - Developed by Google and the successor to VP8, VP9 is a free and open video codec
     - Comparable to HEVC/H.265 in quality and file size
+    - Slower encoding compared to x265
         - Several different encoders are supported:
             - In software: libvpx
             - In hardware: Intel QSV

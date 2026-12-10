@@ -868,12 +868,6 @@ Options may vary slightly depending on hardware / operating system. Run `HandBra
        --enable-qsv-decoding   Allow QSV hardware decoding of the video track
        --disable-qsv-decoding  Disable QSV hardware decoding of the video track,
                                forcing software decoding instead
-       --qsv-async-depth[=number]
-                               Set the number of asynchronous operations that
-                               should be performed before the result is
-                               explicitly synchronized.
-                               Omit 'number' for zero.
-                               (default: 4)
        --qsv-adapter[=index]
                                Set QSV hardware graphics adapter index
                                (default: QSV hardware graphics adapter with

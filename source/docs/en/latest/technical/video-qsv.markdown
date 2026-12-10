@@ -142,7 +142,7 @@ When using HandBrake's command line interface, set the options using the `--enco
 
 ### Available options
 
-Options that your hardware or driver does not support are rejected.
+Options unsupported by your hardware, driver, or selected encoder or decoder are rejected.
 
 | Option                          | Description                                                                 |
 |---------------------------------|-----------------------------------------------------------------------------|

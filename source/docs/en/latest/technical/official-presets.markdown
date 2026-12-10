@@ -165,6 +165,7 @@ HandBrake will disable any Hardware `Preset` where the associated hardware and s
 | H.265 NVENC 1080p60                 | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 QSV 2160p 4K                  | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 QSV 1080p                     | MP4  | H.265 | AAC stereo | Very Fast      |
+| VP9 QSV 1080p30                     | MKV  | VP9   | Opus stereo | Very Fast      |
 | H.265 VCN 2160p60 4K                | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 VCN 1080p60                   | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 MF 2160p60 4K                 | MP4  | H.265 | AAC stereo | Very Fast      |
