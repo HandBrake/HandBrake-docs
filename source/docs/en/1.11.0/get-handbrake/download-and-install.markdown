@@ -48,7 +48,7 @@ On Mac, launch Terminal from your Applications > Utilities folder and use the `s
 
     shasum -a 256 ~/Downloads/HandBrake-*.dmg
 
-Alternatively, the free third-party app [Hashsum](https://itunes.apple.com/us/app/hashsum/id1079442694?mt=12) available on the Mac App Store provides a convenient graphical interface for computing file checksums[^third-party-utilities-1].
+Alternatively, the free third-party web tool [Checksum Calculator](https://hashgenerator.co/checksum-calculator) provides a convenient graphical interface for computing file checksums in your web browser, without installing anything or uploading the file[^third-party-utilities-1].
 
 <!-- /.system-macos -->
 
