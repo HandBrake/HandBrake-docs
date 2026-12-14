@@ -110,20 +110,6 @@ QSV's video processing (VPP) filter can run crop/scale, rotate and format conver
 
 The scaling quality can be selected with the `scalingmode` option (see [Advanced options](#advanced-options)).
 
-## Hyper Encode
-
-On supported systems with more than one QSV media engine (Intel Deep Link), Hyper Encode uses several engines at once to increase encoding speed. It is controlled with the `hyperencode` option:
-
-| Value      | Description                              |
-|------------|------------------------------------------|
-| `off`      | Do not use Hyper Encode.                 |
-| `on`       | Always use Hyper Encode.                 |
-| `adaptive` | Let the driver decide when to use it.    |
-
-    hyperencode=adaptive
-
-If your hardware does not support Hyper Encode, the option is rejected.
-
 ## Systems with multiple GPUs
 
 If your system has more than one QSV capable adapter, HandBrake uses the adapter with the highest hardware generation by default. To select a different adapter, use the `gpu` option, or `--qsv-adapter` on the command line.
@@ -152,7 +138,6 @@ Options unsupported by your hardware, driver, or selected encoder or decoder are
 | `memory-type`                   | `system` or `video`. Where decoded frames are stored.                       |
 | `scalingmode`, `vpp-sm`         | QSV scaler mode: `auto`, `lowpower` or `hq`.                                |
 | `lowpower`                      | `1` or `0`. Enable or disable the low power encoding path.                  |
-| `hyperencode`                   | `off`, `on` or `adaptive`. See [Hyper Encode](#hyper-encode).               |
 | `palette`, `intrabc`            | `1` or `0`. Set both to `1` on supported hardware for AV1 screen-content tools, which can improve compression. |
 | `ref`, `num-ref-frame`          | Number of reference frames (0-16).                                          |
 | `gop-ref-dist`                  | Distance between reference frames (-1 to 32).                               |
