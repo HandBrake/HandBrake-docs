@@ -16,7 +16,7 @@ License_URL:     https://handbrake.fr/docs/license.html
 Installing dependencies on Fedora
 =================================
 
-The following instructions are for [Fedora](https://fedoraproject.org) 43 and 44.
+The following instructions are for [Fedora](https://fedoraproject.org) 44 and 45.
 
 Basic requirements to run commands:
 
