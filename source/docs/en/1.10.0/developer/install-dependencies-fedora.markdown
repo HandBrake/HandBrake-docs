@@ -101,7 +101,7 @@ Install the [RPM Fusion](http://rpmfusion.org) Free repository and related addit
 To build with Dolby Vision support, install the Rust dependencies.
 
     sudo dnf5 install rustup
-    rustup-init -y && source "~/.cargo/env"
+    rustup-init -y && source "${HOME}/.cargo/env"
     rustup target add x86_64-pc-windows-gnu
     cargo install cargo-c
 

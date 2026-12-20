@@ -101,7 +101,7 @@ Install the [RPM Fusion](http://rpmfusion.org) Free repository and related addit
 To build with Dolby Vision support, install the Rust dependencies.
 
     sudo dnf5 install openssl-devel rustup
-    rustup-init -y && source "~/.cargo/env"
+    rustup-init -y && source "${HOME}/.cargo/env"
     cargo install cargo-c
 
 To build with Intel Quick Sync Video and VAAPI support, install the VAAPI dependencies.
