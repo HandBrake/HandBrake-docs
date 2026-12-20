@@ -46,19 +46,19 @@ List available tags in the HandBrake 1.11.x release series, and check out the mo
     git tag --list | grep ^1\.11\.
     git checkout refs/tags/$(git tag -l | grep -E '^1\.11\.[0-9]+$' | tail -n 1)
 
-You can enable or disable various HandBrake features via additional configure parameters. The following is a short list of common parameters; see `./configure --help` for a complete list.
+You can enable or disable various HandBrake features via additional configure parameters. Most `--enable` parameters have a corresponding `--disable` parameter. The following is a short list of common parameters; see `./configure --help` for a complete list.
 
-| Parameter        | Description                                                  |
-|------------------|--------------------------------------------------------------|
-| --enable-fdk-aac | Enable FDK-AAC audio encoder[^fdk-aac-license]               |
-| --enable-nvenc   | Enable Nvidia NVENC video encoder                            |
-| --enable-nvdec   | Enable Nvidia NVDEC video decoder                            |
-| --enable-vaapi   | Enable VAAPI video encoder/decoder                           |
-| --enable-qsv     | Enable Intel Quick Sync Video encoder/decoder                |
-| --enable-vce     | Enable AMD VCN video encoder                                 |
-| --enable-amfdec  | Enable AMD VCN video decoder                                 |
-| --enable-libdovi | Enable libdovi for Dolby Vision HDR support                  |
-| --disable-gtk    | Disable the GTK graphical interface; only build HandBrakeCLI |
+| Parameter          | Description                                                  |
+|--------------------|--------------------------------------------------------------|
+| `--enable-fdk-aac` | Enable FDK-AAC audio encoder[^fdk-aac-license]               |
+| `--enable-nvenc`   | Enable Nvidia NVENC video encoder                            |
+| `--enable-nvdec`   | Enable Nvidia NVDEC video decoder                            |
+| `--enable-vaapi`   | Enable VAAPI video encoder/decoder                           |
+| `--enable-qsv`     | Enable Intel Quick Sync Video encoder/decoder                |
+| `--enable-vce`     | Enable AMD VCN video encoder                                 |
+| `--enable-amfdec`  | Enable AMD VCN video decoder                                 |
+| `--enable-libdovi` | Enable libdovi for Dolby Vision HDR support                  |
+| `--disable-gtk`    | Disable the GTK graphical interface; only build HandBrakeCLI |
 
 Build HandBrake. Append any desired configure parameters to this command.
 
