@@ -16,7 +16,9 @@ License_URL:     https://handbrake.fr/docs/license.html
 Welcome
 =======
 
-Welcome to the English documentation for HandBrake Latest, covering nightly and snapshot builds from [git master](https://github.com/HandBrake/HandBrake/commits/master).
+Welcome to the English documentation for HandBrake, covering development snapshot builds from the latest [source code](https://github.com/HandBrake/HandBrake/commits/master).
+
+*For documentation covering major release versions, go to [Versions](../index.markdown).*
 
 Here are some quick links to get you started:
 
