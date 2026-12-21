@@ -22,7 +22,7 @@ Current release:
 
 - **[HandBrake 1.11.0-1.11.2](1.11.0/index.markdown)**
 
-Development release:
+Development builds:
 
 - [HandBrake Latest](latest/index.markdown)
 
