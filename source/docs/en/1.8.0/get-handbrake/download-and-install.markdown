@@ -49,8 +49,6 @@ On Mac, launch Terminal from your Applications > Utilities folder and use the `s
 
     shasum -a 256 ~/Downloads/HandBrake-*.dmg
 
-Alternatively, the free third-party app [Hashsum](https://itunes.apple.com/us/app/hashsum/id1079442694?mt=12) available on the Mac App Store provides a convenient graphical interface for computing file checksums[^third-party-utilities-1].
-
 <!-- /.system-macos -->
 
 <!-- .system-windows -->
@@ -59,8 +57,6 @@ On Windows, launch a Command Prompt Window and use the `certutil` command. For e
 
     cd Downloads
     certUtil -hashfile <filename> SHA256
-    
-Alternatively, free third-party apps [7-Zip](https://www.7-zip.org)  [Compute Hash](http://www.subisoft.net/ComputeHash.aspx), [ExactFile](http://www.exactfile.com), and [MultiHasher](http://www.abelhadigital.com/multihasher) for Windows provide convenient graphical interfaces for computing file checksums[^third-party-utilities-2].
 
 <!-- /.system-windows -->
 
@@ -212,7 +208,3 @@ Continue to [Checking for updates](check-for-updates.markdown).
 <!-- /.continue -->
 
 [^nightly-builds]: Nightly builds are based on HandBrake's latest development code, including new and experimental features that may be unstable or significantly different than the latest release version. Although everyone is welcome to try them, nightly builds are best suited for experienced users and developers.
-
-[^third-party-utilities-1]: HandBrake is not associated with any third-party checksum utilities. Only use software from vendors you trust.
-
-[^third-party-utilities-2]: HandBrake is not associated with any third-party checksum utilities. Only use software from vendors you trust.
