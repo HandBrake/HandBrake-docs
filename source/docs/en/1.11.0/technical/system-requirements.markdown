@@ -71,51 +71,56 @@ The following describes the level of support available for the current HandBrake
 
 #### FreeBSD
 
-HandBrake is supported on FreeBSD stable and maintenance versions.
+HandBrake is supported on FreeBSD stable and maintenance versions until their end of life.
 
-| FreeBSD Version | Status      | Last Compatible Version | Notes |
-|-----------------|-------------|-------------------------|-------|
-| FreeBSD 13      | Supported   |                         |       |
-| FreeBSD 12      | Supported   |                         |       |
-| FreeBSD 11      | Unsupported | 1.3.3                   |       |
+| FreeBSD Version | Status      | Last Compatible Version | Notes                |
+|-----------------|-------------|-------------------------|----------------------|
+| FreeBSD 15      | Supported   |                         |                      |
+| FreeBSD 14      | Supported   |                         |                      |
+| FreeBSD 13      | Unsupported | HandBrake 1.11.2        | EOL since 2026-04-30 |
+| FreeBSD 12      | Unsupported | HandBrake 1.7.3         | EOL since 2023-12-31 |
+| FreeBSD 11      | Unsupported | HandBrake 1.3.3         | EOL since 2021-11-30 |
 
 #### Fedora
 
 HandBrake is supported on Fedora stable and maintenance versions until their end of life.
 
-| Fedora Version | Status              | Last Compatible Version | Notes                         |
-|----------------|---------------------|-------------------------|-------------------------------|
-| Fedora 43      | Supported           |                         |                               |
-| Fedora 42      | Supported           |                         |                               |
-| Fedora 41      | Deprecated          |                         | EOL since 2025-12-15          |
-| Fedora 40      | Unsupported         | HandBrake 1.9.2         |                               |
-| Fedora 39      | Unsupported         | HandBrake 1.9.2         |                               |
-| Fedora 38      | Unsupported         | HandBrake 1.9.2         |                               |
-| Fedora 37      | Unsupported         | HandBrake 1.6.1         |                               |
-| Fedora 36      | Unsupported         | HandBrake 1.6.1         |                               |
-| Fedora 35      | Unsupported         | HandBrake 1.5.1         |                               |
-| Fedora 34      | Unsupported         | HandBrake 1.5.1         |                               |
-| Fedora 33      | Unsupported         | HandBrake 1.4.2         |                               |
-| Fedora 32      | Unsupported         | HandBrake 1.4.2         |                               |
-| Fedora 31      | Unsupported         | HandBrake 1.4.2         |                               |
-| Fedora 30      | Unsupported         | HandBrake 1.4.2         |                               |
-| Fedora 29      | Unsupported         | HandBrake 1.3.1         |                               |
-| Fedora 28      | Unsupported         | HandBrake 1.3.1         |                               |
+| Fedora Version | Status              | Last Compatible Version | Notes                |
+|----------------|---------------------|-------------------------|----------------------|
+| Fedora 45      | Supported           |                         |                      |
+| Fedora 44      | Supported           |                         |                      |
+| Fedora 43      | Unsupported         | HandBrake 1.11.2        | EOL since 2026-12-02 |
+| Fedora 42      | Unsupported         | HandBrake 1.11.2        | EOL since 2026-05-27 |
+| Fedora 41      | Unsupported         | HandBrake 1.10.2        | EOL since 2025-12-15 |
+| Fedora 40      | Unsupported         | HandBrake 1.9.2         |                      |
+| Fedora 39      | Unsupported         | HandBrake 1.9.2         |                      |
+| Fedora 38      | Unsupported         | HandBrake 1.9.2         |                      |
+| Fedora 37      | Unsupported         | HandBrake 1.6.1         |                      |
+| Fedora 36      | Unsupported         | HandBrake 1.6.1         |                      |
+| Fedora 35      | Unsupported         | HandBrake 1.5.1         |                      |
+| Fedora 34      | Unsupported         | HandBrake 1.5.1         |                      |
+| Fedora 33      | Unsupported         | HandBrake 1.4.2         |                      |
+| Fedora 32      | Unsupported         | HandBrake 1.4.2         |                      |
+| Fedora 31      | Unsupported         | HandBrake 1.4.2         |                      |
+| Fedora 30      | Unsupported         | HandBrake 1.4.2         |                      |
+| Fedora 29      | Unsupported         | HandBrake 1.3.1         |                      |
+| Fedora 28      | Unsupported         | HandBrake 1.3.1         |                      |
 
 #### Ubuntu
 
-HandBrake is supported on the most recent Ubuntu LTS version until a new LTS version is released. Support for older LTS versions may be provided via Flatpak.
+HandBrake is supported on the most recent Ubuntu LTS version until a new LTS version is released. Support for the previous LTS version may be provided for a period of time but is not guaranteed through the LTS end of life date. Support for older LTS versions may be provided via Flatpak static builds.
 
 Interim (non-LTS) versions are typically supported until their end of life.
 
-| Ubuntu Version            | Status              | Last Compatible Version | Notes                              |
-|---------------------------|---------------------|-------------------------|------------------------------------|
-| 24.04 LTS Noble Numbat    | Supported           |                         | Flatpak, and source.               |
-| 22.04 LTS Jammy Jellyfish | Supported           |                         | Flatpak, and source.               |
-| 20.04 LTS Focal Fossa     | Unsupported         | HandBrake 1.9.2         |                                    |
-| 18.04 LTS Bionic Beaver   | Unsupported         | HandBrake 1.3.3         |                                    |
-| 16.04 LTS Xenial Xerus    | Unsupported         | HandBrake 1.1.2         |                                    |
-| 14.04 LTS Trusty Tahr     | Unsupported         | HandBrake 1.1.2         |                                    |
+| Ubuntu Version             | Status              | Last Compatible Version | Notes                     |
+|----------------------------|---------------------|-------------------------|---------------------------|
+| 26.04 LTS Resolute Raccoon | Supported           |                         | Flatpak and source builds |
+| 24.04 LTS Noble Numbat     | Deprecated          | HandBrake 1.11.2        |                           |
+| 22.04 LTS Jammy Jellyfish  | Deprecated          | HandBrake 1.10.2        |                           |
+| 20.04 LTS Focal Fossa      | Unsupported         | HandBrake 1.9.2         |                           |
+| 18.04 LTS Bionic Beaver    | Unsupported         | HandBrake 1.3.3         |                           |
+| 16.04 LTS Xenial Xerus     | Unsupported         | HandBrake 1.1.2         |                           |
+| 14.04 LTS Trusty Tahr      | Unsupported         | HandBrake 1.1.2         |                           |
 
 #### Other
 
