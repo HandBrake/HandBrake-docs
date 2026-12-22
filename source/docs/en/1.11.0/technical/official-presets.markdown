@@ -192,6 +192,8 @@ Preservation `Presets` create lossless video with unaltered or lossless source a
 | Production Proxy 1080p    | MP4  | H.264 | AAC stereo      | 1/4 2160p 4K   | Proxy           | Intra-only  | 1        | Fast              | Average   |
 | Production Proxy 540p     | MP4  | H.264 | AAC stereo      | 1/4 1080p HD   | Proxy           | Intra-only  | 1        | Very Fast         | Small     |
 | Preservation FFV1         | MKV  | FFV1  | Source passthru | Unlimited      | Lossless        |             |          | Depends on source | Gigantic  |
+| Preservation FFV1 FLAC    | MKV  | FFV1  | FLAC            | Unlimited      | Lossless        |             |          | Depends on source | Gigantic  |
+| Preservation FFV1 PCM     | MKV  | FFV1  | PCM             | Unlimited      | Lossless        |             |          | Depends on source | Gigantic  |
 
 ## Deprecated or removed presets
 
