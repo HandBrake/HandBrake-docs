@@ -176,22 +176,29 @@ HandBrake will disable any Hardware `Preset` where the associated hardware and s
 | H.265 Apple VideoToolbox 2160p 4K   | MP4  | H.265 | AAC stereo | Very Fast      |
 | H.265 Apple VideoToolbox 1080p      | MP4  | H.265 | AAC stereo | Very Fast      |
 
-## Production presets
+## Professional presets
 
-HandBrake's Production `Presets` create mastering grade, short GOP, constant frame rate video with high bit rate audio, suited for professional video editing workflows. These presets typically create files much larger than most compressed sources and are not suitable for general use.
+HandBrake's Professional presets are suited for professional video editing and archival workflows. These presets typically create files much larger than most compressed sources and are not suitable for general use.
+
+Production `Presets` create mastering grade, short GOP, constant frame rate video with high bit rate audio.
 
 Production Proxy `Presets` create fast to encode, Intra-only video limited to one-quarter the desired editing resolution.
 
-| Preset                    | Type | Video | Audio      | Max Resolution | Picture Quality | Frame Types | GOP Size | Encoding Speed    | File Size |
-|---------------------------|------|-------|------------|----------------|-----------------|-------------|----------|-------------------|-----------|
-| Production Max            | MP4  | H.264 | AAC stereo | Unlimited      | Max Master      | I/P         | 1-12     | Depends on source | Gigantic  |
-| Production Standard       | MP4  | H.264 | AAC stereo | Unlimited      | Standard Master | I/P         | 1-12     | Depends on source | Huge      |
-| Production Proxy 1080p    | MP4  | H.264 | AAC stereo | 1/4 2160p 4K   | Proxy           | Intra-only  | 1        | Fast              | Average   |
-| Production Proxy 540p     | MP4  | H.264 | AAC stereo | 1/4 1080p HD   | Proxy           | Intra-only  | 1        | Very Fast         | Small     |
+Preservation `Presets` create lossless video with unaltered or lossless source audio, targeting long-term professional archival standards.
+
+| Preset                    | Type | Video | Audio           | Max Resolution | Picture Quality | Frame Types | GOP Size | Encoding Speed    | File Size |
+|---------------------------|------|-------|-----------------|----------------|-----------------|-------------|----------|-------------------|-----------|
+| Production Max            | MP4  | H.264 | AAC stereo      | Unlimited      | Max Master      | I/P         | 1-12     | Depends on source | Gigantic  |
+| Production Standard       | MP4  | H.264 | AAC stereo      | Unlimited      | Standard Master | I/P         | 1-12     | Depends on source | Huge      |
+| Production Proxy 1080p    | MP4  | H.264 | AAC stereo      | 1/4 2160p 4K   | Proxy           | Intra-only  | 1        | Fast              | Average   |
+| Production Proxy 540p     | MP4  | H.264 | AAC stereo      | 1/4 1080p HD   | Proxy           | Intra-only  | 1        | Very Fast         | Small     |
+| Preservation FFV1         | MKV  | FFV1  | Source passthru | Unlimited      | Lossless        |             |          | Depends on source | Gigantic  |
 
 ## Deprecated or removed presets
 
 From time to time, official `Presets` may be deprecated or removed. These and suitable replacements, if available, are listed here.
+
+The Production presets category was renamed Professional in HandBrake 1.8.0.
 
 ### Legacy Web presets
 
