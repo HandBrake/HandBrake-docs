@@ -180,21 +180,34 @@ HandBrake will disable any Hardware `Preset` where the associated hardware and s
 
 HandBrake's Professional presets are suited for professional video editing and archival workflows. These presets typically create files much larger than most compressed sources and are not suitable for general use.
 
-Production `Presets` create mastering grade, short GOP, constant frame rate video with high bit rate audio.
+Production Standard and Max `Presets` create mastering grade, short GOP, constant frame rate video with high bit rate audio. Suitable for 8-bit 4:2:0 workflows where the wide compatibility provided by H.264 video and AAC stereo audio in an MP4 container is desired.
 
-Production Proxy `Presets` create fast to encode, Intra-only video limited to one-quarter the desired editing resolution.
+Production DNxHR and ProRes `Presets` create mastering grade, intra-frame, constant frame rate video with lossless audio. Suitable for up to 10-bit 4:2:2 workflows where visually lossless intermediate/mezzanine formats are supported. ProRes additionally supports hardware accelerated encoding on Apple Macs.
+
+Production Proxy `Presets` create fast to encode, intra-frame video limited to one-quarter the desired primary editing resolution. Choose the proxy preset that most closely matches your primary editing preset, at the desired resolution reduction.
 
 Preservation `Presets` create lossless video with unaltered or lossless source audio, targeting long-term professional archival standards.
 
-| Preset                    | Type | Video | Audio           | Max Resolution | Picture Quality | Frame Types | GOP Size | Encoding Speed    | File Size |
-|---------------------------|------|-------|-----------------|----------------|-----------------|-------------|----------|-------------------|-----------|
-| Production Max            | MP4  | H.264 | AAC stereo      | Unlimited      | Max Master      | I/P         | 1-12     | Depends on source | Gigantic  |
-| Production Standard       | MP4  | H.264 | AAC stereo      | Unlimited      | Standard Master | I/P         | 1-12     | Depends on source | Huge      |
-| Production Proxy 1080p    | MP4  | H.264 | AAC stereo      | 1/4 2160p 4K   | Proxy           | Intra-only  | 1        | Fast              | Average   |
-| Production Proxy 540p     | MP4  | H.264 | AAC stereo      | 1/4 1080p HD   | Proxy           | Intra-only  | 1        | Very Fast         | Small     |
-| Preservation FFV1         | MKV  | FFV1  | Source passthru | Unlimited      | Lossless        |             |          | Depends on source | Gigantic  |
-| Preservation FFV1 FLAC    | MKV  | FFV1  | FLAC            | Unlimited      | Lossless        |             |          | Depends on source | Gigantic  |
-| Preservation FFV1 PCM     | MKV  | FFV1  | PCM             | Unlimited      | Lossless        |             |          | Depends on source | Gigantic  |
+| Preset                        | Type | Video  | Audio           | Max Resolution | Depth / Chroma | Picture Quality     | Frame Types | GOP Size | Encoding Speed    | File Size |
+|-------------------------------|------|--------|-----------------|----------------|----------------|---------------------|-------------|----------|-------------------|-----------|
+| Production Max                | MP4  | H.264  | AAC stereo      | Unlimited      |  8-bit 4:2:0   | HQ Master           | I-/P-frame  | 1-12     | Depends on source | Gigantic  |
+| Production Standard           | MP4  | H.264  | AAC stereo      | Unlimited      |  8-bit 4:2:0   | Standard Master     | I-/P-frame  | 1-12     | Depends on source | Huge      |
+| Production Proxy 1080p        | MP4  | H.264  | AAC stereo      | 1/4 2160p 4K   |  8-bit 4:2:0   | Proxy               | Intra-frame | 1        | Fast              | Average   |
+| Production Proxy 540p         | MP4  | H.264  | AAC stereo      | 1/4 1080p HD   |  8-bit 4:2:0   | Proxy               | Intra-frame | 1        | Very Fast         | Small     |
+| Production DNxHR HQX          | MOV  | DNxHR  | PCM             | Unlimited      | 10-bit 4:2:2   | HQ Master           | Intra-frame | 1        | Medium            | Gigantic  |
+| Production DNxHR SQ           | MOV  | DNxHR  | PCM             | Unlimited      |  8-bit 4:2:2   | Standard Master     | Intra-frame | 1        | Medium            | Gigantic  |
+| Production DNxHR Proxy 2160p  | MOV  | DNxHR  | PCM             | 1/4 4320p 8K   |  8-bit 4:2:2   | Proxy               | Intra-frame | 1        | Medium            | Large     |
+| Production DNxHR Proxy 1080p  | MOV  | DNxHR  | PCM             | 1/4 2160p 4K   |  8-bit 4:2:2   | Proxy               | Intra-frame | 1        | Fast              | Average   |
+| Production DNxHR Proxy 540p   | MOV  | DNxHR  | PCM             | 1/4 1080p HD   |  8-bit 4:2:2   | Proxy               | Intra-frame | 1        | Very Fast         | Small     |
+| Production ProRes 422 HQ      | MOV  | ProRes | PCM             | Unlimited      | 10-bit 4:2:2   | HQ Master           | Intra-frame | 1        | Medium            | Gigantic  |
+| Production ProRes 422         | MOV  | ProRes | PCM             | Unlimited      | 10-bit 4:2:2   | Standard Master     | Intra-frame | 1        | Medium            | Gigantic  |
+| Production ProRes 422 LT      | MOV  | ProRes | PCM             | Unlimited      | 10-bit 4:2:2   | Reduced Size Master | Intra-frame | 1        | Medium            | Huge      |
+| Production ProRes Proxy 2160p | MOV  | ProRes | PCM             | 1/4 4320p 8K   | 10-bit 4:2:2   | Proxy               | Intra-frame | 1        | Medium            | Large     |
+| Production ProRes Proxy 1080p | MOV  | ProRes | PCM             | 1/4 2160p 4K   | 10-bit 4:2:2   | Proxy               | Intra-frame | 1        | Fast              | Average   |
+| Production ProRes Proxy 540p  | MOV  | ProRes | PCM             | 1/4 1080p HD   | 10-bit 4:2:2   | Proxy               | Intra-frame | 1        | Very Fast         | Small     |
+| Preservation FFV1             | MKV  | FFV1   | Source passthru | Unlimited      | Source         | Lossless            |             |          | Depends on source | Gigantic  |
+| Preservation FFV1 FLAC        | MKV  | FFV1   | FLAC            | Unlimited      | Source         | Lossless            |             |          | Depends on source | Gigantic  |
+| Preservation FFV1 PCM         | MKV  | FFV1   | PCM             | Unlimited      | Source         | Lossless            |             |          | Depends on source | Gigantic  |
 
 ## Deprecated or removed presets
 
