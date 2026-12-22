@@ -83,6 +83,9 @@ Social `Presets` are designed to guarantee video up to a certain duration will p
 | Social 25 MB 1 Minute 720p60        | MP4  | H.264 | AAC stereo | Depends on source | Medium         |     25 MB or less |
 | Social 25 MB 2 Minutes 540p60       | MP4  | H.264 | AAC stereo | Depends on source | Medium         |     25 MB or less |
 | Social 25 MB 5 Minutes 360p60       | MP4  | H.264 | AAC stereo | Depends on source | Medium         |     25 MB or less |
+| Social 10 MB 30 Seconds 720p60      | MP4  | H.264 | AAC stereo | Depends on source | Medium         |     10 MB or less |
+| Social 10 MB 1 Minute 540p60        | MP4  | H.264 | AAC stereo | Depends on source | Medium         |     10 MB or less |
+| Social 10 MB 2 Minutes 360p60       | MP4  | H.264 | AAC stereo | Depends on source | Medium         |     10 MB or less |
 
 ## Devices presets
 
