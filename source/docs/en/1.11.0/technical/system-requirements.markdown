@@ -62,7 +62,7 @@ The following describes the level of support available for the current HandBrake
 | Status      | Description                                                              | Support Level        | Maintenance                                                                                                            |
 |-------------|--------------------------------------------------------------------------|----------------------|------------------------------------------------------------------------------------------------------------------------|
 | Supported   | HandBrake is maintained and tested working on these system versions.     | The HandBrake Team and community members provide [volunteer support](../help/community-support.markdown). | [Issue reports](https://github.com/HandBrake/HandBrake/issues) are welcome and addressed based on team availability. |
-| Deprecated  | HandBrake might work on these system versions with limitations.          | No support will be provided. | Most issues will likely not be addressed. Please update to enjoy the latest features and bug fixes.            |
+| Deprecated  | HandBrake might work on these system versions with limitations.          | Support is typically not provided. | Most issues will likely not be addressed. Please update to enjoy the latest features and bug fixes.            |
 | Unsupported | HandBrake does not work or is severely limited on these system versions. | No support will be provided. | No issues will be addressed, regardless of severity. Updating as soon as possible is highly recommended.       |
 
 <!-- .system-linux -->
@@ -135,25 +135,25 @@ See [Where to get HandBrake](../get-handbrake/where-to-get-handbrake.markdown), 
 
 HandBrake is supported on recent versions of macOS, and since version 1.4.0 is a Universal Binary supporting both Intel and Apple Silicon Macs.
 
-
-| macOS Version      | Status              | Last Compatible Version | Notes                              |
-|--------------------|---------------------|-------------------------|------------------------------------|
-| 26 Tahoe           | Supported           |                         | Requires HandBrake 1.8.0 or later. |
-| 15 Sequoia         | Supported           |                         | Requires HandBrake 1.8.0 or later. |
-| 14 Sonoma          | Supported           |                         | Requires HandBrake 1.5.0 or later. |
-| 13 Ventura         | Deprecated          |                         | Requires HandBrake 1.5.0 or later. |
-| 12 Monterey        | Deprecated          |                         | Requires HandBrake 1.4.0 or later. |
-| 11 Big Sur         | Deprecated          |                         | Requires HandBrake 1.4.0 or later. |
-| 10.15 Catalina     | Deprecated          |                         | Requires HandBrake 1.2.2 or later. |
-| 10.14 Mojave       | Deprecated          |                         |                                    |
-| 10.13 High Sierra  | Deprecated          |                         |                                    |
-| 10.12 Sierra       | Unsupported         | 1.4.2                   |                                    |
-| 10.11 El Capitan   | Unsupported         | 1.4.2                   |                                    |
-| 10.10 Yosemite     | Unsupported         | 1.1.2                   |                                    |
-| 10.9 Mavericks     | Unsupported         | 1.1.2                   |                                    |
-| 10.8 Mountain Lion | Unsupported         | 1.1.2                   |                                    |
-| 10.7 Lion          | Unsupported         | 1.1.2                   |                                    |
-| 10.6 Snow Leopard  | Unsupported         | 0.10.5                  |                                    |
+| macOS Version      | Status      | Last Compatible Version | Notes                             |
+|--------------------|-------------|-------------------------|-----------------------------------|
+| 27 Golden Gate     | Supported   |                         |                                   |
+| 26 Tahoe           | Supported   |                         |                                   |
+| 15 Sequoia         | Supported   |                         | Requires HandBrake 1.8.0 or later |
+| 14 Sonoma          | Supported   |                         | Requires HandBrake 1.5.0 or later |
+| 13 Ventura         | Deprecated  |                         | Requires HandBrake 1.5.0 or later |
+| 12 Monterey        | Deprecated  |                         | Requires HandBrake 1.4.0 or later |
+| 11 Big Sur         | Deprecated  |                         | Requires HandBrake 1.4.0 or later |
+| 10.15 Catalina     | Deprecated  |                         | Requires HandBrake 1.2.2 or later |
+| 10.14 Mojave       | Deprecated  |                         |                                   |
+| 10.13 High Sierra  | Deprecated  |                         |                                   |
+| 10.12 Sierra       | Unsupported | HandBrake 1.4.2         |                                   |
+| 10.11 El Capitan   | Unsupported | HandBrake 1.4.2         |                                   |
+| 10.10 Yosemite     | Unsupported | HandBrake 1.1.2         |                                   |
+| 10.9 Mavericks     | Unsupported | HandBrake 1.1.2         |                                   |
+| 10.8 Mountain Lion | Unsupported | HandBrake 1.1.2         |                                   |
+| 10.7 Lion          | Unsupported | HandBrake 1.1.2         |                                   |
+| 10.6 Snow Leopard  | Unsupported | HandBrake 0.10.5        |                                   |
 
 [VLC](https://www.videolan.org/vlc/) is recommended for viewing media files, notably Matroska (MKV), which is not natively supported on macOS.
 
@@ -162,18 +162,21 @@ HandBrake is supported on recent versions of macOS, and since version 1.4.0 is a
 
 ### Windows
 
-HandBrake requires [.NET Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0/runtime) 10.0.x.
-Please becareful when selecting hte correct version to download. See the links under the "Run Desktop Apps" section in hte middle of the page!
+HandBrake is supported on Windows 11 and Windows 10.
 
+HandBrake for Windows requires [Microsoft .NET Desktop Runtime 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0/runtime). Select your architecture from the landing page under "Run Desktop Apps" or use one of the direct downloads below.
 
-| Windows Version | Status              | Last Compatible Version | Notes                        |
-|-----------------|---------------------|-------------------------|------------------------------|
-| Windows 11      | Supported           |                         |                              |
-| Windows 10      | Deprecated          |                         | 1909 or later.               |
-| Windows 8.1     | Unsupported         | 1.3.3                   | 1.4.2 runs with limitations. |
-| Windows 7 SP1   | Unsupported         | 1.3.3                   | 1.4.2 runs with limitations. |
-| Windows Vista   | Unsupported         | 1.0.7                   |                              |
-| Windows XP      | Unsupported         | 0.9.9                   |                              |
+- [Microsoft .NET Desktop Runtime 10 for x64 (AMD or Intel CPUs)](https://aka.ms/dotnet/10.0/windowsdesktop-runtime-win-x64.exe)
+- [Microsoft .NET Desktop Runtime 10 for ARM64 (Qualcomm or other CPUs)](https://aka.ms/dotnet/10.0/windowsdesktop-runtime-win-arm64.exe)
+
+| Windows Version | Status      | Last Compatible Version | Notes                                     |
+|-----------------|-------------|-------------------------|-------------------------------------------|
+| Windows 11      | Supported   |                         |                                           |
+| Windows 10      | Deprecated  |                         | Requires Windows 10 version 1909 or later |
+| Windows 8.1     | Unsupported | HandBrake 1.3.3         | HandBrake 1.4.2 runs with limitations     |
+| Windows 7 SP1   | Unsupported | HandBrake 1.3.3         | HandBrake 1.4.2 runs with limitations     |
+| Windows Vista   | Unsupported | HandBrake 1.0.7         |                                           |
+| Windows XP      | Unsupported | HandBrake 0.9.9         |                                           |
 
 <!-- /.system-windows -->
 
