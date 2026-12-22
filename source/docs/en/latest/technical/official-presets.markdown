@@ -164,6 +164,7 @@ HandBrake will disable any Hardware `Preset` where the associated hardware and s
 | Preset                              | Type | Video | Audio       | Encoding Speed |
 |-------------------------------------|------|-------|-------------|----------------|
 | AV1 QSV 2160p 4K                    | MP4  | AV1   | AAC stereo  | Very Fast      |
+| AV1 VCN 2160p 4K                    | MP4  | AV1   | AAC stereo  | Very Fast      |
 | H.265 NVENC 2160p 4K                | MP4  | H.265 | AAC stereo  | Very Fast      |
 | H.265 NVENC 1080p                   | MP4  | H.265 | AAC stereo  | Very Fast      |
 | H.265 QSV 2160p 4K                  | MP4  | H.265 | AAC stereo  | Very Fast      |
