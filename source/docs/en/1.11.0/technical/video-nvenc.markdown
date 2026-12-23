@@ -18,8 +18,8 @@ NVIDIA NVENC
 
 ## Supported Hardware and Configurations
 
-- NVIDIA GeForce RTX Turing (2060+), Ampere (3060+), Ada Lovelace (4060+) or Ada Lovelace (5060+) series GPU or better
-- NVIDIA Graphics Driver 610.0 or later
+- NVIDIA GeForce RTX Turing (2060+), Ampere (3060+), Ada Lovelace (4060+) or Blackwell (5050+) series GPU or better
+- NVIDIA Graphics Driver 610.00 or later is needed for NVEnc and NVDec to work with the updated NVIDIA Video Codec SDK. (If you had NVEnc working in HandBrake v1.11.x and it's disabled in v1.12.x, you probably need a newer NVIDIA Driver.)
 - Windows 10 or later
 - Limited support is available on some modern Linux distros
 
