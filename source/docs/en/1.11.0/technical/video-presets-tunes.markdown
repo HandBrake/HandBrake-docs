@@ -1,5 +1,6 @@
 ---
 Type:            article
+State:           [ obsolete ]
 Title:           Video encoder presets and tunes
 Project:         HandBrake
 Project_URL:     https://handbrake.fr/

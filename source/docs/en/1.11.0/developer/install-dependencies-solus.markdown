@@ -1,6 +1,6 @@
 ---
 Type:            article
-State:           [ draft ]
+State:           [ obsolete, draft ]
 Title:           Installing dependencies on Solus
 Project:         HandBrake
 Project_URL:     https://handbrake.fr/

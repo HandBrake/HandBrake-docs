@@ -1,5 +1,6 @@
 ---
 Type:            article
+State:           [ obsolete ]
 Title:           Installing dependencies on Clear Linux
 Project:         HandBrake
 Project_URL:     https://handbrake.fr/
