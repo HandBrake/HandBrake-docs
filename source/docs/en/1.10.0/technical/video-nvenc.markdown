@@ -19,8 +19,8 @@ NVIDIA NVENC
 
 ## Supported Hardware and Configurations
 
-- NVIDIA GeForce RTX Turing (2060+), Ampere (3060+), Ada Lovelace (4060+) or Ada Lovelace (5060+) series GPU or better
-- NVIDIA Graphics Driver 570.0 or later
+- NVIDIA GeForce RTX Turing (2050+), Ampere (3050+), Ada Lovelace (4050+), or Blackwell (5050+) series GPU or better
+- NVIDIA Graphics Driver 570.00 or later
 - Windows 10 or later
 - Limited support is available on some modern Linux distros
 

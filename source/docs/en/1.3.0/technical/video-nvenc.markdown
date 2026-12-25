@@ -19,7 +19,7 @@ NVIDIA NVENC
 
 ## Supported Hardware and Configurations 
 
-- NVIDIA GeForce GTX Pascal (1050+) and RTX Turing (1650+, 2060+) series GPU or better
+- NVIDIA GeForce GTX Pascal (1050+) or RTX Turing (1650+, 2050+) series GPU or better
 - NVIDIA Graphics Driver 418.81 or later
 - Windows 10
 - Experimental Linux support is available in HandBrake’s command line interface
